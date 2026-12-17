@@ -2,8 +2,9 @@
 An improvement on the original Mod Menu mod, with considerably more reliability alongside ManifestV2+ support
 
 > [!WARNING]
-> HevLib is required for this mod to function.
-> A download can be found from it's [releases page](https://github.com/rwqfsfasxc100/HevLib/releases/latest)
+> HevLib & HevLib Achievement Icons Are required for this mod to function.
+> 
+> Download: [HevLib](https://github.com/rwqfsfasxc100/HevLib/releases/latest) | [HevLib Achievement Icons](https://github.com/rwqfsfasxc100/HevLib-Achievement-Icons/releases/latest)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M4M01L6LMF)
 

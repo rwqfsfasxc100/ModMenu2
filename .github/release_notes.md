@@ -10,9 +10,9 @@
 - Place downloaded zip file into your mods folder.
 
 > [!WARNING]
-> This mod requires HevLib to function
+> HevLib & HevLib Achievement Icons Are required for this mod to function.
 > 
-> [Download Here](https://github.com/rwqfsfasxc100/HevLib/releases/latest)
+> Download: [HevLib](https://github.com/rwqfsfasxc100/HevLib/releases/latest) | [HevLib Achievement Icons](https://github.com/rwqfsfasxc100/HevLib-Achievement-Icons/releases/latest)
 
 ## First time installing mods?
 If you've never installed mods before, check out either:
